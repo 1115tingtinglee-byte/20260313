@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>咖啡介紹</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="left"> </div>
+        <div class="right">
+            <h1>咖啡<span class="s_text">讓你一天精神飽滿</span></h1>
+            
+            <p>咖啡（英語：coffee廣泛的飲料之一，也是重要經濟作物，其為全球期貨貿易額度第二高（最高為石油）。</p>
+            <hr>
+            <h2>起源</h2>
+            <p>咖啡的來源已無從稽考，有諸多傳說。相傳，今天的奧羅莫人的祖先被認為是首個認識到咖啡樹令人振奮的效果[4]，雖然沒有直接的證據指出非洲咖啡的增長或是本地人會用它作為興奮劑，甚至早於17世紀已經知道。</p>
+            
+            <h3>咖啡的主要成分</h3>
+        <ul>
+            <li>
+                <h3>蔗糖</h3>烘培過程中部分會熱烈解為甲酸、醋酸、如酸、甘醇酸，故含糖量越高的生豆。
+            </li>
+            <li>
+                <h3>咖啡因</h3>略帶苦味，熔點高達237度C，因此烘培好的咖啡熟豆，其咖啡因幾乎完整保留下來，並在萃取時會融入到杯中。
+            </li>
+            <li>
+                <h3>綠原酸</h3>淺培至中培(一爆到二爆中)，約有50%的綠原會降解為奎寧酸(酸澀)，而咖啡亦是人類攝取綠原酸的主要來源。
+            </li>
+        </ul>
+        </div>
+    </div>
+
+    <!DOCTYPE html>
+    <html lang="zh-Hant">
+    <head>
+        <meta charset="UTF-8">
+        <title>互動按鈕範例</title>
+        <style>
+            /* 1. 基本樣式設定 */
+            ul {
+                list-style: none;
+                padding: 20px;
+            }
+    
+            li {
+                margin-bottom: 20px;
+                border: 1px solid #ddd;
+                padding: 15px;
+                width: 300px;
+            }
+    
+            /* 2. 將 h3 設定為咖啡色按鈕樣式 */
+            li h3 {
+                background-color: #6F4E37; /* 咖啡色 */
+                color: white;              /* 白色文字 */
+                padding: 10px 15px;
+                text-align: center;
+                cursor: pointer;
+                border-radius: 5px;
+                display: block;
+                margin-bottom: 10px;
+                transition: transform 0.2s; /* 平滑過渡 */
+            }
+    
+            /* 3. 隱藏 li 內除了 h3 以外的內容 */
+            li .content {
+                display: none;
+                padding: 10px;
+                background-color: #f9f9f9;
+            }
+    
+            /* 4. 滑鼠移入時的動作：顯示內容 & 抖動動畫 */
+            li:hover .content {
+                display: block;
+            }
+    
+            li:hover h3 {
+                animation: shake 0.5s ease-in-out;
+            }
+    
+            /* 左右抖動動畫定義 */
+            @keyframes shake {
+                0% { transform: translateX(0); }
+                25% { transform: translateX(-5px); }
+                50% { transform: translateX(5px); }
+                75% { transform: translateX(-5px); }
+                100% { transform: translateX(0); }
+            }
+        </style>
+    </head>
+    <body>
+    
+    
+        <script>
+            // 5. 點擊按鈕跳轉至維基百科
+            function goToWiki(topic) {
+                const url = `https://zh.wikipedia.org/wiki/${topic}`;
+                window.open(url, '_blank');
+            }
+        </script>
+    
+    </body>
+    </html>
+    
+</body>
+</html>

@@ -1,0 +1,72 @@
+*{
+    /* border: solid 1px black; */
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+html{
+    /* border: solid 1px red; */
+    /* background-color: #ffc0cb; */
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    /* border: solid 1px rgb(134, 187, 255); */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.card{
+    /* border: solid 2px rgb(68, 109, 81); */
+    background-color: bisque;
+    /* height: 500px; */
+    width: 70%;
+    display: flex;
+}
+
+.left{
+    /* border: solid 2px rgb(68, 109, 81); */
+    background-color: rgb(223, 174, 255);
+    width: 30%;
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/1280px-Roasted_coffee_beans.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.right{
+    /* border: solid 2px rgb(68, 109, 81); */
+    background-color: rgb(255, 181, 181);
+    width: 70%;
+}
+
+h1, h2, h3, p, li{
+    /* margin: 10px 30px; */
+    padding: 10px;
+}
+
+h1{
+    font-size: 40px;
+}
+
+s.text{
+    font-size: 20px;
+    margin-left: 30px;
+}
+
+ul{
+    display: flex;
+    padding: 0;
+}
+
+li{
+    flex: 1;
+    list-style-type: none;
+}
+
+.content{
+    display: none;
+}
+li:hover .content{display: block;}
